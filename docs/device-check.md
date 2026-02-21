@@ -1,7 +1,7 @@
 # Device Check — [Your Name]
 
 **Program:** AI.SPIRE Pre-Work
-**Date completed:** [YYYY-MM-DD]
+**Date completed:** 2026-02-20
 **GitHub username:** [your-github-username]
 
 ---
@@ -22,11 +22,17 @@
 
 ## Evidence Checklist
 
-- [ ] Screenshot: OS version
-- [ ] Screenshot: RAM and CPU details
-- [ ] Screenshot: Free disk space
-- [ ] Screenshot: Internet speed test result
-- [ ] Screenshot: Admin rights confirmed
+- [X] Screenshot: OS version
+<img width="449" height="223" alt="Screenshot 2026-02-21 at 12 12 15 AM" src="https://github.com/user-attachments/assets/c4f90d35-4e22-4033-99c9-e4eddbb532c5" />
+- [X] Screenshot: RAM and CPU details<img width="290" height="156" alt="Screenshot 2026-02-21 at 12 13 27 AM" src="https://github.com/user-attachments/assets/6cf919fe-4a4a-46a9-94f6-be6bce813e5f" />
+
+      
+- [X] Screenshot: Free disk space<img width="371" height="281" alt="Screenshot 2026-02-21 at 12 13 43 AM" src="https://github.com/user-attachments/assets/4fa99472-2e50-4a39-bc11-f6e8506a4f03" />
+
+- [X] Screenshot: Internet speed test result<img width="274" height="320" alt="Screenshot 2026-02-21 at 12 13 51 AM" src="https://github.com/user-attachments/assets/953d5fea-3eb6-487c-b75a-8ea88e2471c0" />
+
+- [X] Screenshot: Admin rights confirmed<img width="258" height="275" alt="Screenshot 2026-02-21 at 12 14 16 AM" src="https://github.com/user-attachments/assets/fb9680ae-cfcb-4360-ba18-0ea101c778d3" />
+
 
 **Windows only:**
 - [ ] Screenshot: `wsl -l -v` output showing WSL 2
@@ -42,4 +48,4 @@
 
 ## Device Notes
 
-[Any device issues, constraints, or concerns. Write "None" if everything checks out.]
+None
